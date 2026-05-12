@@ -1,0 +1,13 @@
+# Windows System Files
+desktop.ini
+Thumbs.db
+
+# Python / ML (AICE 및 ML 프로젝트 대비)
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+
+# 대용량 데이터 (필요 시 활성화)
+# *.csv
+# *.zip
